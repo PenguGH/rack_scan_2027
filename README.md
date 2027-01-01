@@ -23,3 +23,4 @@ recommendation provider to connect a real AI model.
 ## Team members:
 Carter Phung
 Nandita Goyal
+Jonathan Campbell
